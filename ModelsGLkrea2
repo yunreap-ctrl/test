@@ -28,7 +28,13 @@
     "https://huggingface.co/queto332/krtest/resolve/main/tanyatrainkrea2_copy_000001000.safetensors",
     "https://huggingface.co/queto332/krtest/resolve/main/Krea2NSFW_V5.safetensors",
     "https://huggingface.co/queto332/krtest/resolve/main/k_painexpression.safetensors",
-    "https://huggingface.co/queto332/krtest/resolve/main/krea2-bloomgirls-realism-step00004000.safetensors"
+    "https://huggingface.co/queto332/krtest/resolve/main/krea2-bloomgirls-realism-step00004000.safetensors",
+    "https://huggingface.co/queto332/krtest/resolve/main/realism_engine_krea2_v3.1.safetensors",
+    "https://huggingface.co/queto332/krtest/resolve/main/cutifier_krea2.safetensors",
+    "https://huggingface.co/queto332/krtest/resolve/main/Krea2_TextFusion_Refusal_Reduction%5B1.0_NoKW%5D.safetensors",
+    "https://huggingface.co/queto332/krtest/resolve/main/refusal_reduction_v2_full_rank.safetensors",
+    "https://huggingface.co/queto332/krtest/resolve/main/brutalsex_krea2_KW_brutalsex.safetensors",
+    "https://huggingface.co/queto332/krtest/resolve/main/k_sloppynew.safetensors"
   ],
   "upscale_models": [
     "https://huggingface.co/lokCX/4x-Ultrasharp/resolve/main/4x-UltraSharp.pth"
